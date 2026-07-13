@@ -1,3 +1,10 @@
-plugin {
-  id 'java'
+plugins {
+    id("java")
+}
+
+group = "com.pavlik_astap"
+version = "1.0-SNAPSHOT"
+
+repositories {
+    mavenCentral()
 }
